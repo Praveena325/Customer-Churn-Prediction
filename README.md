@@ -103,11 +103,27 @@ python churn_prediction.py
 * Use advanced models (XGBoost)
 
 ---
+🧠 Key Features
+Data preprocessing and handling missing values
+Exploratory Data Analysis (EDA) with visual insights
+Feature encoding and scaling
+Machine Learning models: Logistic Regression, Decision Tree, Random Forest
+Model evaluation using Accuracy, Precision, Recall, and Confusion Matrix
+Customer segmentation using K-Means clustering
+Comparison of multiple models to select the best performer
+
+📊 Results
+Random Forest achieved the best performance (~85% accuracy)
+Identified key factors influencing customer churn
+Generated actionable business insights for customer retention
+
+🛠️ Tech Stack
+
+Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Jupyter Notebook
 
 ## 👩‍💻 Author
 
 **Praveena Sankar**
 Aspiring Data Scientist
 
-* LinkedIn: (Add your link)
-* GitHub: (Add your link)
+
